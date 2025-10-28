@@ -1,0 +1,10 @@
+# ===================================================
+# Robots.txt per al lloc web de MORA
+# ===================================================
+
+# Permet a tots els robots accedir a tot el contingut
+User-agent: *
+Disallow: /private/
+
+# Sitemap per ajudar els cercadors a indexar correctament
+Sitemap: /sitemap.xml
